@@ -36,7 +36,7 @@ export function MainSidebar() {
         <SidebarMenu>
           {menuItems.map(({ href, label, icon: Icon }) => (
             <SidebarMenuItem key={href}>
-              <Link href={href} legacyBehavior passHref>
+              <Link href={href} passHref>
                 <SidebarMenuButton
                   isActive={pathname === href}
                   tooltip={{ children: label }}

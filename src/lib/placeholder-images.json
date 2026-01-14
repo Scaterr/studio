@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "cookies",
+      "description": "A plate of chocolate chip cookies",
+      "imageUrl": "https://images.unsplash.com/photo-1590080874088-eec64895b423?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxjb29raWVzJTIwcGxhdGV8ZW58MHx8fHwxNzY4MzkxNDk2fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cookies plate"
+    },
+    {
+      "id": "cereal",
+      "description": "A bowl of breakfast cereal",
+      "imageUrl": "https://images.unsplash.com/photo-1574156814151-ed649f815f4c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxjZXJlYWwlMjBib3dsfGVufDB8fHx8MTc2ODM5MTQ5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cereal bowl"
+    },
+    {
+      "id": "yogurt",
+      "description": "A cup of yogurt with berries",
+      "imageUrl": "https://images.unsplash.com/photo-1492684245835-840208d4b065?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw5fHx5b2d1cnQlMjBiZXJyaWVzfGVufDB8fHx8MTc2ODM5MTQ5Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "yogurt berries"
+    }
+  ]
 }
